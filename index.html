@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#b62342">
+  <meta name="description" content="שאלונים ורעיונות לדייטים ולערבי שותפים של רועי וליאורה.">
+  <meta name="google-maps-browser-key" content="">
+  <title>פגישות לפגושים 2.0 | רועי וליאורה</title>
+  <link rel="stylesheet" href="./style.css?v=google-maps">
+  <script defer src="./app.js?v=date-start"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame mast-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">♥</span><span>רועי וליאורה</span></a>
+      <button class="nav-link" type="button" id="ideas-nav">בנק הרעיונות</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="site-title">
+      <div class="hero-copy">
+        <div class="hero-text">
+          <p class="dedication">מתכנון עכשיו, לחיוכים בעתיד!</p>
+          <h1 id="site-title"><span class="title-words">פגישות<br>לפגושים</span> <bdi class="edition">2.0</bdi></h1>
+          <p class="hero-description">לעוד הרבה דייטים, שמחות ואהבה!</p>
+          <a class="hero-link" href="#planner">בוא נבחר מה עושים</a>
+        </div>
+      </div>
+    </section>
+    <section class="photo-gallery" id="trip-gallery" aria-label="גלריית התמונות של רועי וליאורה">
+      <div class="photo-stage">
+        <img id="gallery-image" src="./gallery/01-seaside-terrace.webp" alt="רועי וליאורה במרפסת מול הים" fetchpriority="high">
+        <button class="gallery-arrow gallery-previous" type="button" aria-label="לתמונה הקודמת" aria-controls="gallery-image" data-gallery-step="-1"></button>
+        <button class="gallery-arrow gallery-next" type="button" aria-label="לתמונה הבאה" aria-controls="gallery-image" data-gallery-step="1"></button>
+      </div>
+      <div class="gallery-controls">
+        <bdi class="gallery-count" id="gallery-count" dir="ltr" aria-hidden="true">1 / 10</bdi>
+        <button class="gallery-playback" id="gallery-playback" type="button" aria-controls="gallery-image">השהיית הדפדוף</button>
+      </div>
+      <span class="sr-only" id="gallery-status" aria-live="polite" aria-atomic="true"></span>
+    </section>
+    <section class="frame planner" id="planner" aria-label="מתכננים ערב">
+      <header class="planner-welcome">
+        <h2>איך הכל התחיל?</h2>
+        <p>
+          יום בא ויום עובר, והשגרה שוחקת,<br>
+          ואז נזכרת שיש דייט - וכבר צוחקת.<br>
+          מה נעשה? מה אלבש? יש מיליון אפשרויות.<br>
+          פיצה, סרט או מקס סטוק ושקית של שטויות?<br>
+          בקצב הזה נתלבט עוד שנים,<br>
+          מזל שיש לנו שאלון שיסדר את העניינים!
+        </p>
+      </header>
+      <div class="mode-bar" aria-label="מסלולים">
+        <button class="mode" type="button" data-mode="date" aria-pressed="true"><span aria-hidden="true">♡</span> דייטים</button>
+        <button class="mode" type="button" data-mode="friends" aria-pressed="false"><span aria-hidden="true">🤙</span> ערבי שותפים</button>
+      </div>
+      <div class="layout">
+        <section class="question-card" id="questionnaire" aria-label="שאלון"></section>
+        <aside class="sidebar" id="ideas" aria-labelledby="ideas-title">
+          <div class="ideas-card">
+            <div class="ideas-heading"><h2 id="ideas-title">בנק הרעיונות</h2><span class="spark" aria-hidden="true">✦</span></div>
+            <p id="ideas-caption"></p>
+            <div id="idea-output" aria-live="polite"></div>
+            <button class="outline" type="button" id="shuffle">תנו לנו רעיון אקראי</button>
+            <details class="add-idea" id="add-panel">
+              <summary>יש לנו רעיון משלנו</summary>
+              <form id="idea-form">
+                <label class="sr-only" for="idea-input">הרעיון שלנו</label>
+                <input id="idea-input" name="idea" maxlength="140" required placeholder="למשל, פיקניק לילה">
+                <button class="small-button" type="submit">לשמור</button>
+              </form>
+            </details>
+            <details class="saved-ideas" id="saved-panel" hidden>
+              <summary>הרעיונות ששמרנו <span id="saved-count"></span></summary>
+              <ul id="saved-list"></ul>
+            </details>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="frame footer">
+    <p>שרק נחייך כל החיים</p>
+    <p>באהבה, עדי</p>
+  </footer>
+</body>
+</html>
